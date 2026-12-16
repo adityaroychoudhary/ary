@@ -20,7 +20,7 @@ export function ResponsiveGlimm({ children }: { children: ReactNode }) {
 
   return (
     <GlimmProvider
-      palette={"spectrum"}
+      palette={"azure"}
       easing="linear"
       sweepMs={isMobile ? 550 : 500}
       outroMs={50}

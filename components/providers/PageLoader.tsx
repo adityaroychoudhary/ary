@@ -11,7 +11,7 @@ export function PageLoader() {
     const handleLoad = () => {
       // 1. Minimum pause so the loader animation has time to be seen
       setTimeout(() => {
-        // Mark document as loaded to kick off .fade-in animations
+        // Mark document as loaded before removing the loader.
         document.documentElement.setAttribute("data-loaded", "true");
         setMounted(true);
       }, 500);

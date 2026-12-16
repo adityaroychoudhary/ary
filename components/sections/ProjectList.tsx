@@ -4,14 +4,13 @@ import type { projects } from "@/lib/data";
 
 type Props = {
   items: typeof projects;
-  startIndex?: number;
 };
 
-export default function ProjectList({ items, startIndex = 0 }: Props) {
+export default function ProjectList({ items }: Props) {
   return (
     <ul className="space-y-4">
-      {items.map((project, i) => (
-        <Reveal as="li" key={project.slug} index={startIndex + i}>
+      {items.map((project) => (
+        <Reveal as="li" key={project.slug}>
           <p>
             {project.href ? (
               <ExternalLink href={project.href} className="italic">

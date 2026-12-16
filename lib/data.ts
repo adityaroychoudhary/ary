@@ -26,26 +26,24 @@ export const projects: Project[] = [
   {
     slug: "monograph",
     title: "Monograph",
-    description:
-      "A local-first screen time tracker.",
+    description: "A local-first screen time tracker.",
     tech: ["Rust", "React", "Tauri", "Cross-platform"],
     href: "https://github.com/adityaroychoudhary/monograph",
   },
   {
-    slug: "wikifetch",
-    title: "WikiFetch",
+    slug: "fluxdl",
+    title: "FluxDL",
     description:
-      "Discord utility bot for instant, summarized Wikipedia knowledge retrieval.",
-    tech: ["Node.js", "Discord.js", "REST API"],
-    href: "https://github.com/adityaroychoudhary",
+      "A self-hosted video downloader. Uses yt-dlp and FastAPI for the backend.",
+    tech: ["React", "Fast API", "yt-dlp", "Python"],
+    href: "https://github.com/adityaroychoudhary/fluxdl",
   },
   {
-    slug: "bffp",
-    title: "Backend From First Principles",
-    description:
-      "A practical, framework-agnostic roadmap for learning backend engineering from first principles.",
-    tech: ["Backend", "Roadmap", "Guide"],
-    href: "https://github.com/adityaroychoudhary/backend-from-first-principles",
+    slug: "weitgeist",
+    title: "Weitgeist",
+    description: "A modern and fast alternative to the Wikipedia website",
+    tech: ["Next.js", "Typescript", "APIs", "shadcn/ui"],
+    href: "https://weitgeist.vercel.app",
   },
 ];
 

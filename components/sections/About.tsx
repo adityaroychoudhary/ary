@@ -1,6 +1,4 @@
-import type { CSSProperties } from "react";
 import Reveal from "../ui/Reveal";
-import { sectionOrder } from "../ui/Reveal";
 import ExternalLink from "@/components/ui/ExternalLink";
 import { links, contact } from "@/lib/data";
 
@@ -38,14 +36,11 @@ const paragraphs = [
   </>,
 ];
 
-export default function About({ order }: { order: number }) {
+export default function About() {
   return (
-    <section
-      className="flex flex-col gap-4 text-justify"
-      style={sectionOrder(order)}
-    >
+    <section className="flex flex-col gap-4 text-justify">
       {paragraphs.map((content, i) => (
-        <Reveal as="p" key={i} index={i}>
+        <Reveal as="p" key={i}>
           {content}
         </Reveal>
       ))}
