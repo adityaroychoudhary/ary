@@ -3,6 +3,7 @@
 import { Fragment } from "react";
 import { usePathname } from "next/navigation";
 import { TransitionLink } from "glimm/next";
+// import { ThemeToggle } from "../providers/ThemeToggle";
 
 const links = [
   { href: "/", label: "Main" },
@@ -33,6 +34,7 @@ export default function Navbar() {
           </Fragment>
         );
       })}
+      {/*<ThemeToggle />*/}
     </nav>
   );
 }

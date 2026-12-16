@@ -9,6 +9,10 @@ import { SmoothScroll } from "@/components/providers/SmoothScroll";
 import { TopGradient, BotGradient } from "@/components/ui/PageMask";
 import Footer from "@/components/layout/Footer";
 import { ResponsiveGlimm } from "@/components/providers/ResponsiveGlimm";
+import { Geist } from "next/font/google";
+import { cn } from "@/lib/utils";
+
+const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 
 const arealMono = localFont({
   src: "./fonts/ABCArealMonoVariable.woff2",
@@ -32,7 +36,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <ViewTransitions>
       <html
         lang="en"
-        className={`${arealMono.variable} ${arealSans.variable} h-full antialiased`}
+        className={cn("h-full", "antialiased", arealMono.variable, arealSans.variable, "font-sans", geist.variable)}
         suppressHydrationWarning
       >
         <body>
